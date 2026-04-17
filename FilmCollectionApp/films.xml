@@ -1,0 +1,61 @@
+<?xml version="1.0" standalone="yes"?>
+<FilmCollectionDataSet>
+  <xs:schema id="FilmCollectionDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="FilmCollectionDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Films">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:int" />
+                <xs:element name="Название" type="xs:string" minOccurs="0" />
+                <xs:element name="Год" type="xs:int" minOccurs="0" />
+                <xs:element name="Автор" type="xs:string" minOccurs="0" />
+                <xs:element name="Режиссер" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+      <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//Films" />
+        <xs:field xpath="Id" />
+      </xs:unique>
+    </xs:element>
+  </xs:schema>
+  <Films>
+    <Id>1</Id>
+    <Название>Начало</Название>
+    <Год>2010</Год>
+    <Автор>Кристофер Нолан</Автор>
+    <Режиссер>Кристофер Нолан</Режиссер>
+  </Films>
+  <Films>
+    <Id>2</Id>
+    <Название>Интерстеллар</Название>
+    <Год>2014</Год>
+    <Автор>Кристофер Нолан</Автор>
+    <Режиссер>Кристофер Нолан</Режиссер>
+  </Films>
+  <Films>
+    <Id>3</Id>
+    <Название>Аватар</Название>
+    <Год>2009</Год>
+    <Автор>Джеймс Кэмерон</Автор>
+    <Режиссер>Джеймс Кэмерон</Режиссер>
+  </Films>
+  <Films>
+    <Id>4</Id>
+    <Название>Титаник</Название>
+    <Год>1997</Год>
+    <Автор>Джеймс Кэмерон</Автор>
+    <Режиссер>Джеймс Кэмерон</Режиссер>
+  </Films>
+  <Films>
+    <Id>5</Id>
+    <Название>Начало</Название>
+    <Год>2010</Год>
+    <Автор>Кристофер Нолан</Автор>
+    <Режиссер>Кристофер Нолан</Режиссер>
+  </Films>
+</FilmCollectionDataSet>
